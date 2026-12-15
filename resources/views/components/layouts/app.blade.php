@@ -17,9 +17,19 @@
 
                 <nav aria-label="Main navigation">
                     <a href="{{ route('debtors.index') }}"
-                        @if (request()->routeIs('debtors.index')) aria-current="page" @endif
+                        @if (request()->routeIs('debtors.*')) aria-current="page" @endif
                         class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
                         Debtors
+                    </a>
+                    <a href="{{ route('loans.index') }}"
+                        @if (request()->routeIs('loans.*')) aria-current="page" @endif
+                        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
+                        Loans
+                    </a>
+                    <a href="{{ route('reports.daily-collection') }}"
+                        @if (request()->routeIs('reports.daily-collection')) aria-current="page" @endif
+                        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
+                        Daily Collection
                     </a>
                 </nav>
             </div>
